@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: json-repair
-  version: "0.64.9"
+  version: "0.64.10"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/json_repair-${{ version }}.tar.gz
-  sha256: 0e7e02e1c04d14b3677f97d13a8ff6b473cacb07b7111857c4202721b14efdc2
+  sha256: 5ecac863042edc067673a6d94f900c8f52840346107068e5f03422c84ce1666d
 
 build:
   number: 0
