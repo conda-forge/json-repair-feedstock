@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: json-repair
-  version: "0.64.10"
+  version: "0.64.11"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/json_repair-${{ version }}.tar.gz
-  sha256: 5ecac863042edc067673a6d94f900c8f52840346107068e5f03422c84ce1666d
+  sha256: 5eefab3bf26f02b7c12ecb295442713aec7db47c1c27ad504c84680a97dc3baf
 
 build:
   number: 0
@@ -30,7 +30,9 @@ tests:
       imports:
         - json_repair
       pip_check: true
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: A package to repair broken json strings
